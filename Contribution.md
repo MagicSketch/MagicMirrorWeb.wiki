@@ -19,4 +19,4 @@ git checkout -b feature/new_feature
 
 4) Once the feature is complete, make a pull request to the official repo and make sure it's based on the `develop` branch.
 
-![](/images/create_pull_request.png)
+![](http://cl.ly/image/390r2V403w1e/create_pull_request.png)
