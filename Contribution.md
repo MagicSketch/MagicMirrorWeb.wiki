@@ -1,4 +1,4 @@
-1) Fork the Magic Mirror repository
+1) Fork the Magic Mirror Web repository
 <iframe src="https://ghbtns.com/github-btn.html?user=jamztang&repo=MagicMirrorWeb&type=fork&count=true&size=large" frameborder="0" scrolling="0" width="158px" height="30px"></iframe>
 
 
