@@ -34,3 +34,5 @@ jekyll serve
 ```
 
 5) Open browser and head to [http://localhost:4000](http://localhost:4000)
+
+![](http://cl.ly/image/433t1m3h2p3T/running.png)
